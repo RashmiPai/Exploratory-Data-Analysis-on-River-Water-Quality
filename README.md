@@ -85,8 +85,4 @@ Plots generated in the analysis:
 
 ## ✍️ Contributors
 
-- Basavaraj Ramappa Bagoji
-- Jacob Rajan George 
-- Praveen V S
 - Rashmi Ramakantha Pai
-- Shivakumar
